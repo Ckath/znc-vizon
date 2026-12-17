@@ -4,7 +4,7 @@ znc module for automatically entering the VIzon lotteries on rizon, triggered by
 ## install
 ```
 # build .so
-znc-build vizon.cpp
+znc-buildmod vizon.cpp
 # copy .so to wherever .znc/modules is, for me /home/znc
 cp vizon.so /home/znc/.znc/modules
 ```
